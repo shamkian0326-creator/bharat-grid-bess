@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bharat-grid-bess"
+version = "0.1.0"
+description = "Zero-dependency India Solar + BESS dispatch optimizer, DISCOM ToD tariff arbitrage simulator, and Scope 2 CO2e accounting CLI."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+  {name = "Dravon", email = "274879411+shamkian0326-creator@users.noreply.github.com"}
+]
+keywords = ["india", "cleantech", "bess", "solar", "microgrid", "ev", "discom", "tod-tariff", "carbon"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Scientific/Engineering",
+  "Topic :: Utilities",
+]
+
+[project.scripts]
+bharat-bess = "bharat_grid_bess.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["bharat_grid_bess*"]
